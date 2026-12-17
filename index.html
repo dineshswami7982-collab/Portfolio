@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Dinesh Swami | Growth Partner for Coaches</title>
     <meta
       name="description"
@@ -11,44 +11,36 @@
     <meta property="og:title" content="Dinesh Swami | Growth Partner for Coaches" />
     <meta
       property="og:description"
-      content="Views don't pay you. Buyers do. Strategic content, universal low-ticket sales funnels and email nurturing systems for coaches."
+      content="Done-for-you Growth Partner for international coaches. Strategic content, low-ticket sales funnels and automated email systems that turn viewers into paying buyers and premium coaching clients."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.voltrixmedia.in/" />
+    <meta property="og:image" content="https://www.voltrixmedia.in/assets/my-photo.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Dinesh Swami | Growth Partner for Coaches" />
     <meta
       name="twitter:description"
-      content="Done-for-you Growth Partner for coaches: Content Strategy + Universal Buyer-to-Client Funnel System."
+      content="Done-for-you Growth Partner for international coaches. Strategic content, low-ticket sales funnels and automated email systems that turn viewers into paying buyers and premium coaching clients."
     />
+    <meta name="twitter:image" content="https://www.voltrixmedia.in/assets/my-photo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' fill='%23050505'/%3E%3Cpath d='M12 2L14.6 9.4L22 12L14.6 14.6L12 22L9.4 14.6L2 12L9.4 9.4L12 2Z' fill='%23e01b1b'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261217b" />
+    <script src="script.js?v=20261217b" defer></script>
   </head>
   <body>
-    <!-- Layer 1: Existing 3D Display Wordmark behind the portrait -->
-    <div class="portfolio-backdrop-layer" aria-hidden="true">
-      <div class="container">
-        <div class="portfolio-wordmark">PORTFOLIO</div>
-      </div>
-    </div>
-
-    <!-- Layer 2: Fixed scroll-driven foreground portrait animation -->
-    <div class="bg-stage" aria-hidden="true">
-      <canvas id="sequence-canvas"></canvas>
-    </div>
-
-    <!-- Layer 3: Edge vignette -->
-    <div class="bg-vignette" aria-hidden="true"></div>
-
-    <!-- Layer 4: Foreground Brand Content -->
     <div class="page-content">
-      <!-- Top Header -->
-      <header class="topbar">
+      <!-- Sticky Top Navigation -->
+      <header class="topbar" id="topbar">
         <div class="container topbar-inner">
           <a href="#top" class="topbar-role" aria-label="Dinesh Swami Home">
             <span class="role-primary">DINESH SWAMI</span>
@@ -65,19 +57,71 @@
             <a href="#contact">Contact</a>
           </nav>
 
-          <a href="#booking" class="topbar-status" data-booking-cta>
-            <span>BOOK A FREE STRATEGY CALL</span>
-            <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4L12 1Z"
-              />
-            </svg>
-          </a>
+          <div class="topbar-right">
+            <a href="#booking" class="topbar-status" data-booking-cta>
+              <span>BOOK A FREE STRATEGY CALL</span>
+              <svg class="sparkle-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4L12 1Z"
+                />
+              </svg>
+            </a>
+
+            <button
+              type="button"
+              class="nav-toggle"
+              id="nav-toggle"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav-drawer"
+            >
+              <span class="nav-toggle-bar"></span>
+              <span class="nav-toggle-bar"></span>
+              <span class="nav-toggle-bar"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Hamburger Drawer -->
+        <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
+          <nav class="container mobile-nav-list" aria-label="Mobile Navigation">
+            <a href="#top">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#growth-system">Growth System</a>
+            <a href="#funnels">Portfolio</a>
+            <a href="#process">Process</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking" class="btn-primary mobile-nav-cta" data-booking-cta>
+              <span>BOOK A FREE STRATEGY CALL</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </nav>
         </div>
       </header>
 
       <!-- Hero Section -->
       <section class="hero" id="top">
+        <div class="portfolio-backdrop-layer" aria-hidden="true">
+          <div class="portfolio-wordmark">PORTFOLIO</div>
+        </div>
+
+        <!-- Centered Static Hero Portrait (in front of PORTFOLIO, behind text/nav) -->
+        <div class="hero-photo-stage" aria-hidden="true">
+          <div class="hero-photo-wrap">
+            <img
+              src="assets/my-photo.png"
+              alt="Dinesh Swami — Done-for-You Growth Partner for Coaches"
+              class="hero-photo"
+              width="920"
+              height="941"
+              fetchpriority="high"
+              decoding="async"
+            />
+            <div class="hero-photo-left-fade"></div>
+          </div>
+        </div>
+
         <div class="container hero-inner">
           <div class="hero-grid">
             <div class="hero-left">
@@ -88,7 +132,8 @@
               </div>
               <p class="hero-subtitle">GROWTH PARTNER FOR COACHES.</p>
               <h1 class="hero-headline">
-                VIEWS DON’T PAY YOU.<br />
+                VIEWS DON’T PAY<br />
+                YOU.<br />
                 <span>BUYERS DO.</span>
               </h1>
               <p class="hero-bio">
@@ -142,13 +187,12 @@
                   </svg>
                 </span>
                 <p class="callout-text">
-                  Content strategy, low-ticket<br />
-                  funnels &amp; email systems built<br />
+                  Content strategy, low-ticket funnels &amp; email systems built
                   to convert viewers into buyers.
                 </p>
               </div>
 
-              <div class="hero-stats">
+              <div class="hero-stats" aria-label="3-Step Client Acquisition Flow">
                 <div class="stat-item">
                   <span class="stat-num">01</span>
                   <span class="stat-label">QUALITY<br />VIEWERS</span>
@@ -282,7 +326,7 @@
               </div>
             </article>
 
-            <!-- Core Service 02 (Stronger Visual Emphasis) -->
+            <!-- Core Service 02 -->
             <article class="service-card core-service-card service-card-primary reveal">
               <div class="service-top">
                 <span class="service-index">02</span>
@@ -509,11 +553,14 @@
                   <span class="mockup-brand">CONCEPT DEMONSTRATION • BUSINESS</span>
                   <span class="mockup-dots"><i></i><i></i><i></i></span>
                 </div>
-                <div class="screenshot-viewport">
+                <div class="screenshot-viewport" tabindex="0" aria-label="Scrollable preview of Business Coaching Funnel sales page">
                   <img
                     src="assets/funnel-business-coaching.png"
                     alt="01 Business Coaching Funnel — Full-page black, white and gold sales page screenshot demonstrating the universal Systeme.io structure"
+                    width="756"
+                    height="1344"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>
@@ -542,11 +589,14 @@
                   <span class="mockup-brand">CONCEPT DEMONSTRATION • FITNESS</span>
                   <span class="mockup-dots"><i></i><i></i><i></i></span>
                 </div>
-                <div class="screenshot-viewport">
+                <div class="screenshot-viewport" tabindex="0" aria-label="Scrollable preview of Fitness Coaching Funnel sales page">
                   <img
                     src="assets/funnel-fitness-coaching.png"
                     alt="02 Fitness Coaching Funnel — Full-page white, charcoal and deep green sales page screenshot demonstrating the universal Systeme.io structure"
+                    width="756"
+                    height="1344"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>
@@ -575,11 +625,14 @@
                   <span class="mockup-brand">CONCEPT DEMONSTRATION • CAREER</span>
                   <span class="mockup-dots"><i></i><i></i><i></i></span>
                 </div>
-                <div class="screenshot-viewport">
+                <div class="screenshot-viewport" tabindex="0" aria-label="Scrollable preview of Career Coaching Funnel sales page">
                   <img
                     src="assets/funnel-career-coaching.png"
                     alt="03 Career Coaching Funnel — Full-page cream, navy and muted blue sales page screenshot demonstrating the universal Systeme.io structure"
+                    width="756"
+                    height="1344"
                     loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>
@@ -604,7 +657,7 @@
         </div>
       </section>
 
-      <!-- Process + Why Work With Me Editorial Section -->
+      <!-- Process + Selective Partnership Editorial Section -->
       <section class="bento-section surface-band" id="process">
         <div class="container">
           <div class="bento-grid bento-grid-2col">
@@ -696,7 +749,7 @@
               </ol>
             </div>
 
-            <!-- Column 2: Why Work With a Growth Partner (Single Editorial Section) -->
+            <!-- Column 2: Selective Partnership -->
             <div class="bento-col bento-col-editorial reveal" id="why-partner">
               <p class="sub-label">SELECTIVE PARTNERSHIP</p>
               <h2 class="section-title">WHY WORK WITH A GROWTH PARTNER?</h2>
@@ -724,7 +777,7 @@
         </div>
       </section>
 
-      <!-- Instagram Profile Showcase (Genuine Profile Only, Zero Fake Reels) -->
+      <!-- Instagram Profile Showcase -->
       <section class="instagram-section surface-band" id="instagram">
         <div class="container">
           <div class="section-header-row">
@@ -775,16 +828,10 @@
               <span>OPEN @DINESHSWAMI.AI ON INSTAGRAM</span>
             </a>
           </div>
-
-          <div
-            class="ig-reels-grid reveal"
-            id="instagram-reels-grid"
-            hidden
-          ></div>
         </div>
       </section>
 
-      <!-- FAQ Accordion (Exactly 5 Questions) -->
+      <!-- FAQ Accordion (5 Questions) -->
       <section class="faq-section surface-band" id="faq">
         <div class="container">
           <div class="section-header-row">
@@ -899,7 +946,7 @@
         </div>
       </section>
 
-      <!-- Final CTA Conversion Section -->
+      <!-- Final CTA Conversion Band -->
       <section class="booking-section surface-band" id="booking">
         <div class="container">
           <div class="booking-banner reveal">
